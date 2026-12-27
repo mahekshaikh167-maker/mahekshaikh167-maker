@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mahek Shaikh 👋
 
-<!--
-**mahekshaikh167-maker/mahekshaikh167-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**B.Pharm Graduate (2026) | Pharmacovigilance • Drug Safety • Clinical Research**
 
-Here are some ideas to get you started:
+I'm looking for an entry-level opportunity in the pharmaceutical or healthcare industry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📄 Publications
+- *Role of Artificial Intelligence in Novel Drug Delivery System*, IJIRT (2026)
+- *Extraction and Evaluation of Pectin from Orange Peels by Acid Extraction*, International Journal of Pharmaceutical Sciences (2026), [DOI](https://doi.org/10.5281/zenodo.22208993)
+
+## 📜 Training
+- Medical Coding Internship, Skill Dunia with E-Cell, IIT Hyderabad
+- Drug Safety & Pharmacovigilance Essentials, Intellect Institute (Grade A)
+- Clinical Trial Management, Intellect Institute
+- Good Clinical Practice (GCP), NIDA-CTN
+- Interpreting Randomized Clinical Trials, Stanford Medicine
+
+## 🛠️ Skills
+Adverse drug reactions • Clinical research • Regulatory practices • MS Excel
+
+## 📫 Contact
+[LinkedIn](https://linkedin.com/in/mahek-shaikh) | mahekshaikh167@gmail.com
+
