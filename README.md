@@ -19,5 +19,5 @@ I'm looking for an entry-level opportunity in the pharmaceutical or healthcare i
 Adverse drug reactions • Clinical research • Regulatory practices • MS Excel
 
 ## 📫 Contact
-[LinkedIn](https://linkedin.com/in/mahek-shaikh) | mahekshaikh167@gmail.com
+[LinkedIn](www.linkedin.com/in/mahek-shaikh-51b238258) | mahekshaikh167@gmail.com
 
